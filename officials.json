@@ -1,0 +1,252 @@
+[
+  {
+    "name": "Ram Chandra Poudel",
+    "name_np": "रामचन्द्र पौडेल",
+    "position": "President",
+    "position_np": "राष्ट्रपति",
+    "ministry": "Office of Pesident",
+    "ministry_np": "राष्ट्रपति कार्यालय",
+    "seat": "",
+    "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtfjPFaZ7JI5LoAq9X3fIj57m5GEQdpmnZcz5xkuesbccl16oKdQM6V0RBq2qytZDGiY3OMCkM_BhKNdqEFxW_L5xDBIp_DRMD09-kprL-"
+  },
+{
+    "name": "Susila Karki",
+    "name_np": "सुसिला कार्की",
+    "position": "Prime Minister",
+    "position_np": "प्रधानमन्त्री (अन्तरिम)",
+    "ministry": "Office of the Prime Minister and Council of Ministers",
+    "ministry_np": "प्रधानमन्त्री तथा मन्त्रिपरिषद्को कार्यालय",
+    "seat": "",
+    "photo": "https://assets-cdn.kathmandupost.com/uploads/source/news/2018/miscellaneous/Susila-Karki--19022018113917.jpg"
+  },
+  {
+    "name": "Kulman Ghising",
+    "name_np": "कुलमान घिसिङ",
+    "position": "Minister of Urban Development",
+    "position_np": "नगर विकास मन्त्री",
+    "ministry": "Ministry of Urban Development",
+    "ministry_np": "नगर विकास मन्त्रालय",
+    "seat": "Minister",
+    "photo": "https://ace.edu.np/wp-content/uploads/Kulman-Ghising.jpg"
+  },
+  {
+    "name": "Rameshwor Prasad Khanal",
+    "name_np": "रामेश्वर प्रसाद खनाल",
+    "position": "Minister of Finance",
+    "position_np": "अर्थ मन्त्री",
+    "ministry": "Ministry of Finance",
+    "ministry_np": "अर्थ मन्त्रालय",
+    "seat": "",
+    "photo": "https://republicaimg.nagariknewscdn.com/shared/web/uploads/media/2eswzLBkDcq3HEETf3KYF25X2DAQlUQVZh2oHDRf.jpg"
+  },
+  {
+    "name": "Jagdish Kharel",
+    "name_np": "जगदीश खरेल",
+    "position": "Minister of Communications and Information Technology",
+    "position_np": "संचार तथा सूचना प्रविधि मन्त्री",
+    "ministry": "Ministry of Communications and Information Technology",
+    "ministry_np": "संचार तथा सूचना प्रविधि मन्त्रालय",
+    "seat": "",
+    "photo": "https://assets-api.kathmandupost.com/thumb.php?src=https://assets-cdn.kathmandupost.com/uploads/source/news/2025/third-party/55129851533162101718892028449282730828433486n-1758546306.jpg"
+  },
+  {
+    "name": "Om Prakash Aryal",
+    "name_np": "ओम प्रकाश अर्याल",
+    "position": "Minister of Home Affairs",
+    "position_np": "गृह मन्त्री",
+    "ministry": "Ministry of Home Affairs",
+    "ministry_np": "गृह मन्त्रालय",
+    "seat": "",
+    "photo": "https://enewspolar.com/wp-content/uploads/2025/10/Om-Prakash-Aryal-768x432.jpg"
+  },
+  {
+    "name": "Vacant Vacant",
+    "name_np": "खाली",
+    "position": "Minister of Labour, Employment and Social Security",
+    "position_np": "श्रम, रोजगार तथा सामाजिक सुरक्षा मन्त्री",
+    "ministry": "Ministry of Labour, Employment and Social Security",
+    "ministry_np": "श्रम, रोजगार तथा सामाजिक सुरक्षा मन्त्रालय",
+    "seat": "",
+    "photo": "https://static.vecteezy.com/system/resources/previews/017/607/481/non_2x/vacancy-office-chair-job-vacancy-sign-empty-seat-hire-concept-business-recruitment-hr-vacant-desk-human-resources-management-flat-isolated-illustration-vector.jpg"
+  },
+  {
+    "name": "Susila Karki",
+    "name_np": "सुसिला कार्की",
+    "position": "Minister of Foreign Affairs",
+    "position_np": "परराष्ट्र मन्त्री",
+    "ministry": "Ministry of Foreign Affairs",
+    "ministry_np": "परराष्ट्र मन्त्रालय",
+    "seat": "",
+    "photo": "https://assets-cdn.kathmandupost.com/uploads/source/news/2018/miscellaneous/Susila-Karki--19022018113917.jpg"
+  },
+  {
+    "name": "Mahabir Pun",
+    "name_np": "महावीर पुन",
+    "position": "Minister of Education, Science and Technology",
+    "position_np": "शिक्षा, विज्ञान तथा प्रविधि मन्त्री",
+    "ministry": "Ministry of Education, Science and Technology",
+    "ministry_np": "शिक्षा, विज्ञान तथा प्रविधि मन्त्रालय",
+    "seat": "",
+    "photo": "https://annapurnaexpress.prixacdn.net/media/albums/Mahabir_Pun_QSXHIlEhiA.jpg"
+  },
+  {
+    "name": "Kulman Ghising",
+    "name_np": "कुलमान घिसिङ",
+    "position": "Minister of Water Supply",
+    "position_np": "जल आपूर्ति मन्त्री",
+    "ministry": "Ministry of Water Supply",
+    "ministry_np": "जल आपूर्ति मन्त्रालय",
+    "seat": "",
+    "photo": "https://ace.edu.np/wp-content/uploads/Kulman-Ghising.jpg"
+  },
+  {
+    "name": "Anil Kumar Sinha",
+    "name_np": "अनिल कुमार सिन्हा",
+    "position": "Minister of Land Management, Cooperatives and Poverty Alleviation",
+    "position_np": "भूमि व्यवस्था, सहकारी तथा गरिबी निवारण मन्त्री",
+    "ministry": "Ministry of Land Management, Cooperatives and Poverty Alleviation",
+    "ministry_np": "भूमि व्यवस्था, सहकारी तथा गरिबी निवारण मन्त्रालय",
+    "seat": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Anil_kumar_sinha.jpg"
+  },
+  {
+    "name": "Anil Kumar Sinha",
+    "name_np": "अनिल कुमार सिन्हा",
+    "position": "Minister of Industry, Commerce and Supplies",
+    "position_np": "उद्योग, वाणिज्य तथा आपूर्ति मन्त्री",
+    "ministry": "Ministry of Industry, Commerce and Supplies",
+    "ministry_np": "उद्योग, वाणिज्य तथा आपूर्ति मन्त्रालय",
+    "seat": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Anil_kumar_sinha.jpg"
+  },
+  {
+    "name": "Vacant Vacant",
+    "name_np": "खाली",
+    "position": "Minister of Women, Children and Senior Citizens",
+    "position_np": "महिला, बालबालिका तथा जेष्ठ नागरिक मन्त्री",
+    "ministry": "Ministry of Women, Children and Senior Citizens",
+    "ministry_np": "महिला, बालबालिका तथा जेष्ठ नागरिक मन्त्रालय",
+    "seat": "",
+    "photo": "https://static.vecteezy.com/system/resources/previews/017/607/481/non_2x/vacancy-office-chair-job-vacancy-sign-empty-seat-hire-concept-business-recruitment-hr-vacant-desk-human-resources-management-flat-isolated-illustration-vector.jpg"
+  },
+  {
+    "name": "Kulman Ghising",
+    "name_np": "कुलमान घिसिङ",
+    "position": "Minister of Physical Infrastructure and Transport",
+    "position_np": "भौतिक पूर्वाधार तथा यातायात मन्त्री",
+    "ministry": "Ministry of Physical Infrastructure and Transport",
+    "ministry_np": "भौतिक पूर्वाधार तथा यातायात मन्त्रालय",
+    "seat": "",
+    "photo": "https://ace.edu.np/wp-content/uploads/Kulman-Ghising.jpg"
+  },
+  {
+    "name": "Vacant Vacant",
+    "name_np": "खाली",
+    "position": "Minister of Youth and Sports",
+    "position_np": "युवा तथा खेलकुद मन्त्री",
+    "ministry": "Ministry of Youth and Sports",
+    "ministry_np": "युवा तथा खेलकुद मन्त्रालय",
+    "seat": "",
+    "photo": "https://static.vecteezy.com/system/resources/previews/017/607/481/non_2x/vacancy-office-chair-job-vacancy-sign-empty-seat-hire-concept-business-recruitment-hr-vacant-desk-human-resources-management-flat-isolated-illustration-vector.jpg"
+  },
+  {
+    "name": "Vacant Vacant",
+    "name_np": "खाली",
+    "position": "Minister of Health and Population",
+    "position_np": "स्वास्थ्य तथा जनसंख्या मन्त्री",
+    "ministry": "Ministry of Health and Population",
+    "ministry_np": "स्वास्थ्य तथा जनसंख्या मन्त्रालय",
+    "seat": "",
+    "photo": "https://static.vecteezy.com/system/resources/previews/017/607/481/non_2x/vacancy-office-chair-job-vacancy-sign-empty-seat-hire-concept-business-recruitment-hr-vacant-desk-human-resources-management-flat-isolated-illustration-vector.jpg"
+  },
+  {
+    "name": "Anil Kumar Sinha",
+    "name_np": "अनिल कुमार सिन्हा",
+    "position": "Minister of Law, Justice and Parliamentary Affairs",
+    "position_np": "कानून, न्याय तथा संसदीय मामिला मन्त्री",
+    "ministry": "Ministry of Law, Justice and Parliamentary Affairs",
+    "ministry_np": "कानून, न्याय तथा संसदीय मामिला मन्त्रालय",
+    "seat": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Anil_kumar_sinha.jpg"
+  },
+  {
+    "name": "Vacant Vacant",
+    "name_np": "खाली",
+    "position": "Minister of Culture, Tourism and Civil Aviation",
+    "position_np": "संस्कृति, पर्यटन तथा नागरिक उड्डयन मन्त्री",
+    "ministry": "Ministry of Culture, Tourism and Civil Aviation",
+    "ministry_np": "संस्कृति, पर्यटन तथा नागरिक उड्डयन मन्त्रालय",
+    "seat": "",
+    "photo": "https://static.vecteezy.com/system/resources/previews/017/607/481/non_2x/vacancy-office-chair-job-vacancy-sign-empty-seat-hire-concept-business-recruitment-hr-vacant-desk-human-resources-management-flat-isolated-illustration-vector.jpg"
+  },
+  {
+    "name": "Madan Prasad Pariyar",
+    "name_np": "मदन प्रसाद परियार",
+    "position": "Minister of Agriculture and Livestock Development",
+    "position_np": "कृषि तथा पशुपन्छी विकास मन्त्री",
+    "ministry": "Ministry of Agriculture and Livestock Development",
+    "ministry_np": "कृषि तथा पशुपन्छी विकास मन्त्रालय",
+    "seat": "",
+    "photo": "https://republicaimg.nagariknewscdn.com/shared/web/uploads/media/hRz1uMpjxdgP9iKUe84Y6uhpsqDV9b4ZUlpyjQhD.jpg"
+  },
+  {
+    "name": "Susila Karki",
+    "name_np": "सुसिला कार्की",
+    "position": "Minister of Defence",
+    "position_np": "रक्षा मन्त्री",
+    "ministry": "Ministry of Defence",
+    "ministry_np": "रक्षा मन्त्रालय",
+    "seat": "",
+    "photo": "https://assets-cdn.kathmandupost.com/uploads/source/news/2018/miscellaneous/Susila-Karki--19022018113917.jpg"
+  },
+  {
+    "name": "Kulman Ghising",
+    "name_np": "कुलमान घिसिङ",
+    "position": "Minister of Energy, Water Resources and Irrigation",
+    "position_np": "ऊर्जा, जल स्रोत तथा सिँचाइ मन्त्री",
+    "ministry": "Ministry of Energy, Water Resources and Irrigation",
+    "ministry_np": "ऊर्जा, जल स्रोत तथा सिँचाइ मन्त्रालय",
+    "seat": "",
+    "photo": "https://ace.edu.np/wp-content/uploads/Kulman-Ghising.jpg"
+  },
+  {
+    "name": "Rameshwor Prasad Khanal",
+    "name_np": "रामेश्वर प्रसाद खनाल",
+    "position": "Minister of Federal Affairs and General Administration",
+    "position_np": "संघीय मामिला तथा सामान्य प्रशासन मन्त्री",
+    "ministry": "Ministry of Federal Affairs and General Administration",
+    "ministry_np": "संघीय मामिला तथा सामान्य प्रशासन मन्त्रालय",
+    "seat": "",
+    "photo": "https://republicaimg.nagariknewscdn.com/shared/web/uploads/media/2eswzLBkDcq3HEETf3KYF25X2DAQlUQVZh2oHDRf.jpg"
+  },
+  {
+    "name": "Bablu Gupta",
+    "name_np": "बब्लु गुप्ता",
+    "position": "Minister of Youth and Sports",
+    "position_np": "युवा तथा खेलकुद मन्त्री",
+    "ministry": "Ministry of Youth and Sports",
+    "ministry_np": "युवा तथा खेलकुद मन्त्रालय",
+    "seat": "",
+    "photo": "https://neplays.com/img/posts/Bablu-Gupta.jpg"
+},
+  {
+    "name": "Sudha Sharma Gautam",
+    "name_np": "सुधा शर्मा गौतम",
+    "position": "Minister of health and population",
+    "position_np": "स्वास्थ्य तथा जनसंख्या मन्त्री",
+    "ministry": "Ministry of health and population",
+    "ministry_np": "स्वास्थ्य तथा जनसंख्या मन्त्रालय",
+    "seat": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Sudha_Sharma_Gautam.png/250px-Sudha_Sharma_Gautam.png"
+},
+  {
+    "name": "Susila Karki",
+    "name_np": "सुसिला कार्की",
+    "position": "Minister of Forests and Environment",
+    "position_np": "वन तथा वातावरण मन्त्री",
+    "ministry": "Ministry of Forests and Environment",
+    "ministry_np": "वन तथा वातावरण मन्त्रालय",
+    "seat": "",
+    "photo": "https://assets-cdn.kathmandupost.com/uploads/source/news/2018/miscellaneous/Susila-Karki--19022018113917.jpg"
+  }
+]
