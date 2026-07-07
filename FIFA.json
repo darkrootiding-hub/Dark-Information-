@@ -1,9 +1,27 @@
 {
   "matches": [
     {
+      "id": "arg_egy_2026",
       "title": "Argentina vs Egypt",
-      "streamUrl": "https://example.com/live/stream.m3u8",
-      "quality": ["360p", "720p", "1080p"]
+      "homeTeam": "Argentina",
+      "awayTeam": "Egypt",
+      "homeLogo": "https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/ar.svg",
+      "awayLogo": "https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/eg.svg",
+      "competition": "International Friendly",
+      "stadium": "Cairo International Stadium",
+      "status": "LIVE",
+      "time": "65'",
+      "score": "2 - 1",
+      "viewers": 98250,
+      "streamUrl": "https://test-streams.mux.dev/x36xhg/x36xhg.m3u8",
+      "quality": [
+        "Auto",
+        "1080p",
+        "720p",
+        "480p",
+        "360p"
+      ],
+      "lineups": "Martinez (GK), Molina, Romero, Otamendi, Tagliafico, De Paul, Fernandez, Mac Allister, Messi (C), Alvarez, Garnacho|El Shenawy (GK), Hany, Abdelmonem, Hegazy, Hamdi, Elneny, Fathy, Trezeguet, Marmoush, Salah (C), Mostafa Mohamed"
     }
   ]
 }
