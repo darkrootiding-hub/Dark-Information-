@@ -1,0 +1,9 @@
+{
+  "matches": [
+    {
+      "title": "Argentina vs Brazil",
+      "streamUrl": "https://example.com/live/stream.m3u8",
+      "quality": ["360p", "720p", "1080p"]
+    }
+  ]
+}
